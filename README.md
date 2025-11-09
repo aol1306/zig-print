@@ -9,7 +9,7 @@ Created to test Zig's dependency management.
 Run:
 
 ```bash
-zig fetch --save https://github.com/aol1306/zig-print
+zig fetch --save git+https://github.com/aol1306/zig-print
 ```
 
 Then add the dependency to your `build.zig`:
