@@ -1,0 +1,13 @@
+.{
+    .name = .zig_print,
+    .version = "0.0.0",
+    .fingerprint = 0x2c1da54765d531ae, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.15.2",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
